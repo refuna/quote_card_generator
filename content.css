@@ -1,0 +1,163 @@
+/**
+ * Sentence-to-Card Generator - Content Script Styles
+ * 为内容脚本提供样式支持
+ */
+
+/* 选择指示器样式 */
+#sentence-card-indicator {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+#sentence-card-indicator .indicator-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#sentence-card-indicator .indicator-text {
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+#sentence-card-indicator .indicator-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+#sentence-card-indicator .indicator-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: translateY(-1px);
+}
+
+#sentence-card-indicator .indicator-btn:active {
+  transform: translateY(0);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* 卡片预览样式 */
+.sentence-card-preview {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  z-index: 10001;
+  max-width: 400px;
+  width: 90%;
+  padding: 24px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  animation: cardAppear 0.3s ease-out;
+}
+
+@keyframes cardAppear {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+.sentence-card-preview .card-content {
+  text-align: center;
+  line-height: 1.6;
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.sentence-card-preview .card-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.sentence-card-preview .card-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.sentence-card-preview .card-btn-primary {
+  background: #667eea;
+  color: white;
+}
+
+.sentence-card-preview .card-btn-primary:hover {
+  background: #5a6fd8;
+  transform: translateY(-1px);
+}
+
+.sentence-card-preview .card-btn-secondary {
+  background: #f8f9fa;
+  color: #6c757d;
+  border: 1px solid #dee2e6;
+}
+
+.sentence-card-preview .card-btn-secondary:hover {
+  background: #e9ecef;
+  border-color: #adb5bd;
+}
+
+/* 遮罩层 */
+.sentence-card-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 10000;
+  animation: overlayAppear 0.3s ease-out;
+}
+
+@keyframes overlayAppear {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* 响应式设计 */
+@media (max-width: 480px) {
+  .sentence-card-preview {
+    width: 95%;
+    padding: 20px;
+  }
+  
+  .sentence-card-preview .card-content {
+    font-size: 14px;
+  }
+  
+  .sentence-card-preview .card-actions {
+    flex-direction: column;
+  }
+  
+  .sentence-card-preview .card-btn {
+    width: 100%;
+  }
+}

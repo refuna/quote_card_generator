@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentence-to-Card Generator 测试页面</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f8f9fa;
+        }
+        
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .test-section {
+            margin: 30px 0;
+            padding: 20px;
+            border: 2px dashed #e9ecef;
+            border-radius: 8px;
+        }
+        
+        .test-section h2 {
+            color: #667eea;
+            margin-top: 0;
+        }
+        
+        .highlight-text {
+            background: linear-gradient(120deg, #a8edea 0%, #fed6e3 100%);
+            padding: 2px 4px;
+            border-radius: 4px;
+        }
+        
+        .quote {
+            font-style: italic;
+            color: #666;
+            border-left: 4px solid #667eea;
+            padding-left: 20px;
+            margin: 20px 0;
+        }
+        
+        .instructions {
+            background: #e3f2fd;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .instructions h3 {
+            margin-top: 0;
+            color: #1976d2;
+        }
+        
+        .instructions ol {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        
+        .instructions li {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Sentence-to-Card Generator 测试页面</h1>
+        
+        <div class="instructions">
+            <h3>🧪 测试说明</h3>
+            <ol>
+                <li>确保已安装并启用 Sentence-to-Card Generator 扩展</li>
+                <li>选择下面任意一段文本</li>
+                <li>点击出现的"📝 生成卡片"按钮</li>
+                <li>或右键选择"📝 生成卡片"菜单项</li>
+                <li>测试各种功能和样式选项</li>
+            </ol>
+        </div>
+
+        <div class="test-section">
+            <h2>📖 经典文学</h2>
+            <p>选择下面的经典名言来测试扩展功能：</p>
+            
+            <div class="quote">
+                "生活就像一盒巧克力，你永远不知道下一颗是什么味道。" —— 《阿甘正传》
+            </div>
+            
+            <div class="quote">
+                "成功不是终点，失败也不是末日，重要的是继续前进的勇气。" —— 温斯顿·丘吉尔
+            </div>
+            
+            <div class="quote">
+                "知识就是力量，但热情是知识的灵魂。" —— 本杰明·富兰克林
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h2>💡 励志格言</h2>
+            <p>这些励志格言非常适合制作成精美的卡片：</p>
+            
+            <p>选择这段文本：<span class="highlight-text">"每一次跌倒都是为了更好地站起来，每一次失败都是成功的垫脚石。"</span></p>
+            
+            <p>或者选择这段：<span class="highlight-text">"梦想不会发光，发光的是追梦的人。"</span></p>
+            
+            <p>还有这段：<span class="highlight-text">"不要害怕慢，只要不停下来。"</span></p>
+        </div>
+
+        <div class="test-section">
+            <h2>🎨 设计理念</h2>
+            <p>以下文本展示了设计思维和创意理念：</p>
+            
+            <p>选择这段关于设计的文字：<span class="highlight-text">"好的设计不仅仅是美观，更是功能与美学的完美结合。"</span></p>
+            
+            <p>或者选择这段：<span class="highlight-text">"简约是复杂的终极形式，简单是最高级的复杂。"</span></p>
+        </div>
+
+        <div class="test-section">
+            <h2>🌟 人生感悟</h2>
+            <p>这些人生感悟可以制作成有意义的卡片：</p>
+            
+            <p>选择这段感悟：<span class="highlight-text">"时间是最好的老师，但遗憾的是，它杀死了所有的学生。"</span></p>
+            
+            <p>或者选择这段：<span class="highlight-text">"人生没有彩排，每一天都是现场直播。"</span></p>
+            
+            <p>还有这段：<span class="highlight-text">"真正的幸福不是拥有更多，而是需要更少。"</span></p>
+        </div>
+
+        <div class="test-section">
+            <h2>🔬 科技与创新</h2>
+            <p>关于科技和创新的思考：</p>
+            
+            <p>选择这段科技名言：<span class="highlight-text">"未来已经到来，只是分布不均。"</span></p>
+            
+            <p>或者选择这段：<span class="highlight-text">"创新就是把复杂的事情变简单，把简单的事情变有趣。"</span></p>
+        </div>
+
+        <div class="instructions">
+            <h3>✅ 测试检查清单</h3>
+            <ol>
+                <li>✓ 文本选择功能是否正常</li>
+                <li>✓ 选择指示器是否显示</li>
+                <li>✓ 右键菜单是否出现</li>
+                <li>✓ 弹出窗口是否正常打开</li>
+                <li>✓ 模板切换是否流畅</li>
+                <li>✓ 样式调整是否实时生效</li>
+                <li>✓ 预览功能是否正常</li>
+                <li>✓ 导出图片功能是否工作</li>
+                <li>✓ 复制文本功能是否正常</li>
+                <li>✓ 帮助文档是否可访问</li>
+            </ol>
+        </div>
+
+        <div class="test-section">
+            <h2>🐛 问题反馈</h2>
+            <p>如果您在使用过程中遇到任何问题，请：</p>
+            <ul>
+                <li>检查浏览器控制台是否有错误信息</li>
+                <li>确认扩展已正确安装和启用</li>
+                <li>尝试刷新页面后重新测试</li>
+                <li>查看扩展的权限设置</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        // 添加一些交互效果
+        document.addEventListener('DOMContentLoaded', function() {
+            // 为高亮文本添加点击效果
+            const highlightTexts = document.querySelectorAll('.highlight-text');
+            highlightTexts.forEach(text => {
+                text.addEventListener('click', function() {
+                    // 选中文本
+                    const range = document.createRange();
+                    range.selectNodeContents(this);
+                    const selection = window.getSelection();
+                    selection.removeAllRanges();
+                    selection.addRange(range);
+                });
+            });
+
+            // 添加页面加载完成提示
+            console.log('Sentence-to-Card Generator 测试页面已加载');
+            console.log('请选择任意文本测试扩展功能');
+        });
+    </script>
+</body>
+</html>

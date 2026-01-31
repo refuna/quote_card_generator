@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quote Card Generator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <!-- Header -->
+    <header class="popup-header">
+      <div class="header-content">
+        <div class="logo">
+          <span class="logo-icon">📝</span>
+          <h1 class="logo-text">Quote Card</h1>
+        </div>
+        <div class="version">v1.0.0</div>
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="popup-main">
+      <!-- Text Input Section -->
+      <section class="text-input-section">
+        <div class="section-header">
+          <h2>Text Content</h2>
+          <button class="clear-btn" id="clearTextBtn">Clear</button>
+        </div>
+        <div class="input-container">
+          <textarea
+            id="textInput"
+            placeholder="Enter or paste text to convert into a card..."
+            rows="4"
+          ></textarea>
+          <div class="input-footer">
+            <span class="char-count" id="charCount">0 characters</span>
+            <button class="paste-btn" id="pasteBtn">📋 Paste</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Card Template Selection -->
+      <section class="template-section">
+        <div class="section-header">
+          <h2>Card Templates</h2>
+        </div>
+        <div class="template-grid" id="templateGrid">
+          <!-- Templates will be dynamically generated via JavaScript -->
+        </div>
+      </section>
+
+      <!-- Style Customization -->
+      <section class="style-section">
+        <div class="section-header">
+          <h2>Style Settings</h2>
+        </div>
+        <div class="style-controls">
+          <div class="control-group">
+            <label for="fontSize">Font Size</label>
+            <input type="range" id="fontSize" min="12" max="24" value="16">
+            <span class="value-display" id="fontSizeValue">16px</span>
+          </div>
+
+          <div class="control-group">
+            <label for="textColor">Text Color</label>
+            <input type="color" id="textColor" value="#333333">
+          </div>
+
+          <div class="control-group">
+            <label for="bgColor">Background Color</label>
+            <input type="color" id="bgColor" value="#ffffff">
+          </div>
+
+          <div class="control-group">
+            <label for="borderRadius">Border Radius</label>
+            <input type="range" id="borderRadius" min="0" max="20" value="8">
+            <span class="value-display" id="borderRadiusValue">8px</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Card Preview -->
+      <section class="preview-section">
+        <div class="section-header">
+          <h2>Preview</h2>
+        </div>
+        <div class="preview-container">
+          <div class="card-preview" id="cardPreview">
+            <div class="preview-placeholder">
+              Select text and template to see preview
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Action Buttons -->
+      <section class="actions-section">
+        <div class="action-buttons">
+          <button class="btn btn-primary" id="generateBtn">
+            <span class="btn-icon">✨</span>
+            Generate Card
+          </button>
+          <button class="btn btn-secondary" id="exportBtn" disabled>
+            <span class="btn-icon">💾</span>
+            Export Image
+          </button>
+          <button class="btn btn-secondary" id="copyBtn" disabled>
+            <span class="btn-icon">📋</span>
+            Copy Text
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="popup-footer">
+      <div class="footer-content">
+        <span class="footer-text">Select text on any webpage or type here</span>
+        <button class="help-btn" id="helpBtn">?</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Help Modal -->
+  <div class="modal-overlay" id="helpModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>How to Use</h3>
+        <button class="modal-close" id="closeHelpModal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="help-section">
+          <h4>📝 Quick Start</h4>
+          <ol>
+            <li>Select any text on a webpage</li>
+            <li>Click the "Generate Card" button that appears</li>
+            <li>Or type text directly in this interface</li>
+            <li>Choose your favorite card template</li>
+            <li>Adjust style and colors</li>
+            <li>Generate and export your card</li>
+          </ol>
+        </div>
+        <div class="help-section">
+          <h4>🎨 Features</h4>
+          <ul>
+            <li>Multiple beautiful card templates</li>
+            <li>Custom colors and fonts</li>
+            <li>One-click export to image</li>
+            <li>Copy to clipboard support</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
